@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    container_name: python-template-app
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+      - ./.env:/app/.env
+    environment:
+      - PYTHONPATH=/app/src
+    command: uv run python -m python_template.main
+    # Uncomment if your app is a web service
+    # ports:
+    #   - "8000:8000"
+
+  # Example database service (uncomment if needed)
+  # postgres:
+  #   image: postgres:15
+  #   container_name: python-template-db
+  #   environment:
+  #     POSTGRES_DB: python_template
+  #     POSTGRES_USER: user
+  #     POSTGRES_PASSWORD: password
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+  #   ports:
+  #     - "5432:5432"
+
+  # Example Redis service (uncomment if needed)
+  # redis:
+  #   image: redis:7-alpine
+  #   container_name: python-template-redis
+  #   ports:
+  #     - "6379:6379"
+
+# volumes:
+#   postgres_data:

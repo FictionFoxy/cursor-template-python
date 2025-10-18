@@ -1,0 +1,45 @@
+# Cursor Rules - Agent Instructions
+
+## Primary Instructions
+This project uses organized documentation files for comprehensive development guidelines. Always read the relevant files before starting work.
+
+## Required Reading Order (by priority)
+
+### 1. Critical Rules (MUST READ FIRST)
+Read `info_for_agent/python_specific/critical_rules.md` - Contains the most important user preferences, safety rules, and essential requirements.
+
+### 2. Python Standards
+Read `info_for_agent/python_specific/python_standards.md` - Python coding standards, testing, configuration, and best practices.
+
+### 3. Project Structure
+Read `info_for_agent/python_specific/project_structure.md` - Project organization, file structure, and setup guidelines.
+
+### 4. Development Workflow
+Read `info_for_agent/python_specific/development_workflow.md` - Commands, testing, debugging, and performance considerations.
+
+### 5. Pitfalls and Solutions
+Read `info_for_agent/python_specific/pitfalls_and_solutions.md` - Common issues and their solutions.
+
+### 6. Reusable Patterns
+Read `info_for_agent/python_specific/reusable_patterns.md` - Design patterns and best practices.
+
+## Project-Specific Documentation
+- `info_for_agent/project_specific/` - Contains project-specific documentation and lessons learned
+- `info_for_agent/general/` - Contains general model contexts and information
+
+## Quick Reference
+- Always start with `critical_rules.md` for safety and user preferences
+- Use the README.md in each directory for navigation
+- Follow the organized structure for comprehensive development guidance
+
+## User Commands
+- "rem this" or "rem [something]" = add information to the appropriate organized rules file based on content type:
+  - Safety rules, user preferences → `info_for_agent/python_specific/critical_rules.md`
+  - Python coding standards, testing → `info_for_agent/python_specific/python_standards.md`
+  - Project structure, organization → `info_for_agent/python_specific/project_structure.md`
+  - Commands, workflow → `info_for_agent/python_specific/development_workflow.md`
+  - Common issues, solutions → `info_for_agent/python_specific/pitfalls_and_solutions.md`
+  - Patterns, best practices → `info_for_agent/python_specific/reusable_patterns.md`
+  - Project-specific info → `info_for_agent/project_specific/`
+- Always ask for permission before modifying any rules files
+- Never use force flags without explicit user approval

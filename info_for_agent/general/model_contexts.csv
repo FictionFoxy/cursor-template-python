@@ -1,0 +1,31 @@
+provider,model_name,default_context,max_mode
+Anthropic,Claude 3 Opus,60k,-
+Anthropic,Claude 3.5 Haiku,60k,-
+Anthropic,Claude 3.7 Sonnet,200k,-
+Anthropic,Claude 4 Opus,-,200k
+Anthropic,Claude 4 Sonnet,200k,-
+Anthropic,Claude 4 Sonnet 1M,-,1M
+Anthropic,Claude 4.1 Opus,-,200k
+Anthropic,Claude 4.5 Haiku,200k,-
+Anthropic,Claude 4.5 Sonnet,200k,1M
+DeepSeek,Deepseek R1 (05/28),60k,-
+DeepSeek,Deepseek V3,60k,-
+DeepSeek,Deepseek V3.1,60k,-
+Google,Gemini 2.5 Flash,-,1M
+Google,Gemini 2.5 Pro,200k,1M
+OpenAI,GPT 4.1,200k,1M
+OpenAI,GPT-4o,128k,-
+OpenAI,GPT-4o mini,60k,-
+OpenAI,GPT-5,272k,-
+OpenAI,GPT-5 Fast,272k,-
+OpenAI,GPT-5 Mini,272k,-
+OpenAI,GPT-5 Nano,272k,-
+OpenAI,GPT-5-Codex,272k,-
+OpenAI,GPT-5-Pro,272k,-
+xAI,Grok 3 Beta,132k,-
+xAI,Grok 3 Mini,132k,-
+xAI,Grok 4,256k,-
+xAI,Grok 4 Fast,200k,2M
+xAI,Grok Code,256k,-
+OpenAI,o3,200k,-
+OpenAI,o4-mini,200k,-
